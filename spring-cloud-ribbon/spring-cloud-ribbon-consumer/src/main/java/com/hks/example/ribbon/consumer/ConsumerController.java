@@ -8,7 +8,7 @@ import org.springframework.web.client.RestTemplate;
 /**
  * 描述:调用提供者的 `home` 方法
  *
- * @author hekuangsheng
+ * @author singgel
  * @create 2017-12-05 18:53
  **/
 @RestController

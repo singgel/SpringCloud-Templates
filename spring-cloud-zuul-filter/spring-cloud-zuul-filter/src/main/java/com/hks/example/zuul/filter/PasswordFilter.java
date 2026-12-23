@@ -10,7 +10,7 @@ import javax.servlet.http.HttpServletRequest;
 /**
  * 描述: 过滤器 Password
  *
- * @author hekuangsheng
+ * @author singgel
  * @create 2017-12-11 15:40
  **/
 public class PasswordFilter extends ZuulFilter {

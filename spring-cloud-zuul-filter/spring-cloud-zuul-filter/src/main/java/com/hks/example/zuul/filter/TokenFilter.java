@@ -11,7 +11,7 @@ import javax.servlet.http.HttpServletRequest;
 /**
  * 描述: 过滤器 token
  *
- * @author hekuangsheng
+ * @author singgel
  * @create 2017-12-11 14:38
  **/
 public class TokenFilter extends ZuulFilter {
